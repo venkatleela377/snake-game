@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Courier+New&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'Courier New', monospace;
+  
+  --color-bg-base: #050508;
+  --color-panel: rgba(20, 20, 30, 0.8);
+  --color-neon-green: #39FF14;
+  --color-neon-cyan: #00F3FF;
+  --color-neon-pink: #FF00E5;
+  --color-text-main: #E0E0FF;
+  --color-text-dim: #8080A0;
+}
+
+@layer base {
+  body {
+    @apply bg-bg-base text-text-main overflow-hidden font-sans;
+    background-image: radial-gradient(circle at 50% 50%, #101025 0%, #050508 100%);
+  }
+}
+
+@layer utilities {
+  .sleek-panel {
+    background: var(--color-panel);
+    border: 1px solid rgba(0, 243, 255, 0.3);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+  }
+
+  .neon-glow {
+    box-shadow: 0 0 15px rgba(0, 243, 255, 0.4);
+  }
+
+  .neon-text-glow {
+    text-shadow: 0 0 15px rgba(0, 243, 255, 0.4);
+  }
+}
+
